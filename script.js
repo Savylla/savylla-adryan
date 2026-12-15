@@ -2301,15 +2301,15 @@ const projetos = [
   },
   {
     id: 79,
-    nome: "Disney",
+    nome: "Disney+",
     categoria: "video",
     categoriaLabel: "Filmmaker",
     ano: "2025",
     videoId: "",
-    descricao: "Produção de conteúdo audiovisual para campanhas da Disney em plataformas digitais.",
+    descricao: "Produção de conteúdo audiovisual para campanhas do Disney+ em plataformas digitais.",
     ficha: {
       "Função": "Filmmaker",
-      "Marca": "Disney",
+      "Marca": "Disney+",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
       "Tipo": "Conteúdo para Redes Sociais",
