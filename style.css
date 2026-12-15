@@ -1287,6 +1287,10 @@ iframe.trabalhos__hover-video.active {
   opacity: 1;
 }
 
+/* `.trabalhos__thumb video` (height:auto) vence a altura de .trabalhos__hover-video
+   e deixaria uma prévia 16:9 como faixa no topo do card 9:16. */
+.trabalhos__thumb video.trabalhos__hover-video { height: 100%; }
+
 .trabalhos__item:hover .trabalhos__hover-video.active {
   transform: scale(1.05);
 }
@@ -1466,6 +1470,18 @@ iframe.trabalhos__hover-video.active {
    ~7px à altura do container e quebrava a proporção exata. */
 .modal__video > video,
 .modal__video > img { display: block; }
+
+/* Aviso no lugar do player quando o arquivo hospedado não carrega. */
+.modal__video-erro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin: 0;
+  padding: 24px;
+  text-align: center;
+  color: var(--text-dim);
+}
 
 /* Lite-youtube embed: preenche containers (override do max-width:720px e ::after 16:9 hack) */
 .modal__video lite-youtube,

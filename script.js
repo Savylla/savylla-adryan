@@ -687,16 +687,16 @@ const projetos = [
     nome: "Drogasil",
     categoria: "video",
     categoriaLabel: "Filmmaker + Direção",
-    ano: "2025",
+    ano: "2025 - 2026",
     videoId: "",
-    descricao: "Produção de conteúdo para TikTok da Drogasil com diversos creators, incluindo Daniela Castelo, Débora Melo, Julia Helen, Larissa Venturini, Yago Capita, Andrei Lamberg, Murilo Amorim, Thays Godinho Ribeiro, Anny Melo e Quéren Hapuque. Ampla série de produções entre fevereiro e agosto de 2025.",
+    descricao: "Produção de conteúdo para TikTok da Drogasil com diversos creators, incluindo Daniela Castelo, Débora Melo, Julia Helen, Larissa Venturini, Yago Capita, Andrei Lamberg, Murilo Amorim, Thays Godinho Ribeiro, Anny Melo e Quéren Hapuque. Ampla série de produções entre fevereiro de 2025 e fevereiro de 2026.",
     ficha: {
       "Função": "Filmmaker + Direção",
       "Marca": "Drogasil",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
       "Tipo": "Conteúdo para Redes Sociais",
-      "Período": "Fev - Ago 2025"
+      "Período": "Fev 2025 - Fev 2026"
     },
     videos: [
       { youtubeId: "5rciUtPVuL0", direcao: true, talento: "Daniela Castelo" },
@@ -716,7 +716,7 @@ const projetos = [
       { youtubeId: "4Uofj7ZBmtw", direcao: true, talento: "Larissa Venturini" },
       { youtubeId: "3vt2ctF6ZBg", direcao: true, talento: "Larissa Venturini" },
       { youtubeId: "Oo5AF_iUASU", direcao: true, talento: "Larissa Venturini" },
-      { youtubeId: "bCQmkH50a8s", talento: "Yago Capita" },
+      { youtubeId: "bCQmkH50a8s", direcao: true, talento: "Yago Capita" },
       { youtubeId: "VUx0Rxx0_no", talento: "Andrei Lamberg" },
       { youtubeId: "ZCgxHei4D6I", talento: "Andrei Lamberg" },
       { youtubeId: "tMDNOb91s1Q", talento: "Andrei Lamberg" },
@@ -748,7 +748,29 @@ const projetos = [
       { youtubeId: "OIC_kkT4u-o", talento: "Yago Capita" },
       { youtubeId: "GL8dWgbun18", talento: "Yago Capita" },
       { youtubeId: "tx2GDqTC7r4", talento: "Yago Capita" },
-      { youtubeId: "k58aVMVH9Sw", talento: "Carolina Cruz" }
+      { youtubeId: "k58aVMVH9Sw", direcao: true, talento: "Carolina Cruz" },
+      { arquivo: "86a8b88bk", talento: "Pedro Ruivo" },
+      { arquivo: "86aatddev", talento: "Carolina Cruz" },
+      { arquivo: "86ab5u99d", talento: "Carolina Malagutti" },
+      { arquivo: "86a7nafcb", talento: "Renan Teiva" },
+      { arquivo: "86a8b88ca", talento: "Lívia Lima" },
+      { arquivo: "86aatddfd", talento: "Carolina Cruz" },
+      { arquivo: "86ab5u9a0", talento: "Carolina Malagutti" },
+      { arquivo: "86a8b88d9", talento: "Lívia Lima" },
+      { arquivo: "86ab5u9ap", talento: "Carolina Malagutti" },
+      { arquivo: "86a8b88e2", talento: "Lívia Lima" },
+      { arquivo: "86a8yap29", direcao: true, talento: "Yago Capita" },
+      { arquivo: "86aatddgf", talento: "Carolina Cruz" },
+      { arquivo: "86ab5u9c1", talento: "Carolina Malagutti" },
+      { arquivo: "86a7nafeh", talento: "Renan Teiva" },
+      { arquivo: "86a8b88eq", talento: "Pedro Ruivo" },
+      { arquivo: "86a7naff5", talento: "Renan Teiva" },
+      { arquivo: "86a8b88f3", talento: "Lívia Lima" },
+      { arquivo: "86a8yap9m", direcao: true, talento: "Yago Capita" },
+      { arquivo: "86a8b88f9", talento: "Pedro Ruivo" },
+      { arquivo: "86a8yapd4", direcao: true, talento: "Yago Capita" },
+      { arquivo: "86a7nafg7", talento: "Renan Teiva" },
+      { arquivo: "86a8b88fq", talento: "Pedro Ruivo" }
     ],
     galeria: []
   },
@@ -816,7 +838,27 @@ const projetos = [
       { youtubeId: "TtfjanvFocw", talento: "Marcelo Klein" },
       { youtubeId: "ratqvzQX73Y", talento: "Antônio Bastos" },
       { youtubeId: "CVmumik2hnw", talento: "Daniela Castelo" },
-      { youtubeId: "Mh_TPDkDH70", talento: "André Lemos" }
+      { youtubeId: "Mh_TPDkDH70", talento: "André Lemos" },
+      { arquivo: "86aanbn59", talento: "André Lemos" },
+      { arquivo: "86abj0m4d", talento: "Daniela Castelo" },
+      { arquivo: "86aanbn5j", talento: "André Lemos" },
+      { arquivo: "86abh2zz3", talento: "Amanda Ribeiro" },
+      { arquivo: "86aanbn62", talento: "André Lemos" },
+      { arquivo: "86abh2zzv", talento: "Amanda Ribeiro" },
+      { arquivo: "86abj0m70", talento: "André Lemos" },
+      { arquivo: "86aanbn6j", talento: "Loretta Martins" },
+      { arquivo: "86abj0m7m", talento: "André Lemos" },
+      { arquivo: "86abj0mcu", talento: "Letícia Pedro" },
+      { arquivo: "86aanbn72", talento: "Loretta Martins" },
+      { arquivo: "86abj0mdk", talento: "Letícia Pedro" },
+      { arquivo: "86aanbn7f", talento: "Loretta Martins" },
+      { arquivo: "86abj0mam", talento: "André Lemos" },
+      { arquivo: "86aanbn7p", talento: "Loretta Martins" },
+      { arquivo: "86abhz16g", talento: "Raphael Monteiro" },
+      { arquivo: "86abj0mcm", talento: "Daniela Castelo" },
+      { arquivo: "86aanbn80", talento: "André Lemos" },
+      { arquivo: "86abj0mdj", talento: "Daniela Castelo" },
+      { arquivo: "86a8e3hgr", talento: "Nalu Moura" }
     ],
     galeria: []
   },
@@ -837,7 +879,7 @@ const projetos = [
       "Ano": "2025 - 2026"
     },
     videos: [
-      { youtubeId: "-f56zYQ3fDA", talento: "Letícia Machado" },
+      { youtubeId: "-f56zYQ3fDA", direcao: true, talento: "Letícia Machado" },
       { youtubeId: "6ZMZNKIWJ4c", direcao: true, talento: "Karol Alves" },
       { youtubeId: "Aq1O9dt5xWI", direcao: true, talento: "Julia Helen" },
       { youtubeId: "nmyY1x5cS_Y", direcao: true, talento: "Karol Alves" },
@@ -873,7 +915,18 @@ const projetos = [
       { youtubeId: "xux8Z7bUgpY", direcao: true, talento: "Quezia Castro" },
       { youtubeId: "5qStD36HNoQ", direcao: true, talento: "Quezia Castro" },
       { youtubeId: "ubhaAB_eEjk", direcao: true, talento: "Quéren Hapuque" },
-      { youtubeId: "r5UP4Wt0h3M", direcao: true, talento: "Quéren Hapuque" }
+      { youtubeId: "r5UP4Wt0h3M", direcao: true, talento: "Quéren Hapuque" },
+      { arquivo: "86a7vmac8", talento: "Pedro Pires" },
+      { arquivo: "86a8m7m46", talento: "Bruna Noronha" },
+      { arquivo: "86aawfdta", talento: "Quéren Hapuque" },
+      { arquivo: "86a7haq8y", talento: "Luccas Abreu" },
+      { arquivo: "86a8m7m5j", talento: "Bruna Noronha" },
+      { arquivo: "86a7pgn9b", talento: "Drico Alves" },
+      { arquivo: "17tw8yvnkhm", direcao: true, talento: "Bruna Noronha" },
+      { arquivo: "86a7haq9e", talento: "Letícia Machado" },
+      { arquivo: "86a8m7m6u", talento: "Bruna Noronha" },
+      { arquivo: "86a8m7m7f", talento: "Bruna Noronha" },
+      { arquivo: "86a7haqb1", direcao: true, talento: "Renan Teiva" }
     ],
     galeria: []
   },
@@ -882,16 +935,16 @@ const projetos = [
     nome: "Raia",
     categoria: "video",
     categoriaLabel: "Filmmaker + Direção",
-    ano: "2025",
+    ano: "2025 - 2026",
     videoId: "",
-    descricao: "Campanhas de conteúdo para TikTok da Raia com múltiplos criadores de conteúdo, entre março e agosto de 2025.",
+    descricao: "Campanhas de conteúdo para TikTok da Raia com múltiplos criadores de conteúdo, entre março de 2025 e fevereiro de 2026.",
     ficha: {
       "Função": "Filmmaker + Direção",
       "Marca": "Raia",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
       "Tipo": "Conteúdo para Redes Sociais",
-      "Período": "Mar - Ago 2025"
+      "Período": "Mar 2025 - Fev 2026"
     },
     videos: [
       { youtubeId: "NEHleVfNaZQ", talento: "Loretta Martins" },
@@ -954,10 +1007,22 @@ const projetos = [
       { youtubeId: "69XENhu2ZLQ", talento: "Júlia Horta" },
       { youtubeId: "BVxlxR_CRKc", talento: "Júlia Horta" },
       { youtubeId: "JbdzrKKP6Qw", talento: "Lara Gay" },
-      { youtubeId: "bM1w0WL-N4I", talento: "Lara Gay" },
+      { youtubeId: "bM1w0WL-N4I", direcao: true, talento: "Lara Gay" },
       { youtubeId: "oOh-g3OiCWo", talento: "Lara Gay" },
-      { youtubeId: "yypqTjCPpfs", talento: "Lara Gay" },
-      { youtubeId: "DWEWlJZtEUY", talento: "Clara Giffoni" }
+      { youtubeId: "yypqTjCPpfs", direcao: true, talento: "Lara Gay" },
+      { youtubeId: "DWEWlJZtEUY", talento: "Clara Giffoni" },
+      { arquivo: "86a7ce7y8", talento: "Júlia Pinheiro Pinto" },
+      { arquivo: "86ab5u99n", talento: "Quéren Hapuque" },
+      { arquivo: "86a9t5h90", talento: "Loretta Martins" },
+      { arquivo: "86ab5u9ae", talento: "Quéren Hapuque" },
+      { arquivo: "86a8wfmdx", direcao: true, talento: "Frederico Volkmann" },
+      { arquivo: "86a9t5h9u", talento: "Loretta Martins" },
+      { arquivo: "86ab5u9bw", talento: "Quéren Hapuque" },
+      { arquivo: "86a7ce7zt", talento: "Júlia Pinheiro Pinto" },
+      { arquivo: "86a9t5hb1", talento: "Loretta Martins" },
+      { arquivo: "86ab5u9cp", talento: "Quéren Hapuque" },
+      { arquivo: "86a7ce812", talento: "Júlia Pinheiro Pinto" },
+      { arquivo: "86a7ce81t", talento: "Júlia Pinheiro Pinto" }
     ],
     galeria: []
   },
@@ -965,12 +1030,12 @@ const projetos = [
     id: 22,
     nome: "Bradesco",
     categoria: "video",
-    categoriaLabel: "Filmmaker",
+    categoriaLabel: "Filmmaker + Direção",
     ano: "2025 - 2026",
     videoId: "",
     descricao: "Produção de conteúdo audiovisual para campanhas digitais do Bradesco em plataforma TikTok.",
     ficha: {
-      "Função": "Filmmaker",
+      "Função": "Filmmaker + Direção",
       "Marca": "Bradesco",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
@@ -982,13 +1047,14 @@ const projetos = [
       { youtubeId: "I1PYDVfc2A4", talento: "Pedro Zurawski" },
       { youtubeId: "DDXT9lkQUK4", talento: "Pedro Zurawski" },
       { youtubeId: "1NCpqO2JDYA", talento: "Pedro Zurawski" },
-      { youtubeId: "xiM6_X6yALw", talento: "Jorge Hissa" },
-      { youtubeId: "EJCbUlPcEsw", talento: "Jorge Hissa" },
-      { youtubeId: "R_eMeHFFFVM", talento: "Jorge Hissa" },
-      { youtubeId: "UdgJsE0Lyu0", talento: "Pedro Ruivo" },
-      { youtubeId: "2t6zKJiidyo", talento: "Jorge Hissa" },
-      { youtubeId: "7F-XTs7O2VE", talento: "Pedro Ruivo" },
-      { youtubeId: "SDL5JRfZU9o", talento: "Pedro Ruivo" }
+      { youtubeId: "xiM6_X6yALw", direcao: true, talento: "Jorge Hissa" },
+      { youtubeId: "EJCbUlPcEsw", direcao: true, talento: "Jorge Hissa" },
+      { youtubeId: "R_eMeHFFFVM", direcao: true, talento: "Jorge Hissa" },
+      { youtubeId: "UdgJsE0Lyu0", direcao: true, talento: "Pedro Ruivo" },
+      { youtubeId: "2t6zKJiidyo", direcao: true, talento: "Jorge Hissa" },
+      { youtubeId: "7F-XTs7O2VE", direcao: true, talento: "Pedro Ruivo" },
+      { youtubeId: "SDL5JRfZU9o", direcao: true, talento: "Pedro Ruivo" },
+      { arquivo: "86acdj8xt", direcao: true, talento: "Pedro Ruivo" }
     ],
     galeria: []
   },
@@ -1022,7 +1088,10 @@ const projetos = [
       { youtubeId: "5rYCACBOAYY", talento: "Frederico Volkmann" },
       { youtubeId: "vC3ObmufVpo", talento: "Frederico Volkmann" },
       { youtubeId: "uH4KK0HTjHI", talento: "Frederico Volkmann" },
-      { youtubeId: "I3OYnOGyxJs", talento: "Frederico Volkmann" }
+      { youtubeId: "I3OYnOGyxJs", talento: "Frederico Volkmann" },
+      { arquivo: "86a77r04w", talento: "Adam Pereira" },
+      { arquivo: "86a77qzw5", talento: "Adam Pereira" },
+      { arquivo: "86a77qzkf", talento: "Adam Pereira" }
     ],
     galeria: []
   },
@@ -1047,7 +1116,11 @@ const projetos = [
       { youtubeId: "l5PiIUoa8Is", talento: "Clara Giffoni" },
       { youtubeId: "otPsDTAN-iM", direcao: true, talento: "Karol Alves" },
       { youtubeId: "36jEg7uyN4g", direcao: true, talento: "Karol Alves" },
-      { youtubeId: "topA6s23vLk", direcao: true, talento: "Karol Alves" }
+      { youtubeId: "topA6s23vLk", direcao: true, talento: "Karol Alves" },
+      { arquivo: "86a7fzxaz", talento: "Adam Pereira" },
+      { arquivo: "86a7g02zg", talento: "Adam Pereira" },
+      { arquivo: "86a7g05rq", talento: "Adam Pereira" },
+      { arquivo: "86a7g068z", talento: "Adam Pereira" }
     ],
     galeria: []
   },
@@ -1081,23 +1154,23 @@ const projetos = [
     id: 26,
     nome: "Carolina Herrera",
     categoria: "video",
-    categoriaLabel: "Filmmaker",
-    ano: "2025",
+    categoriaLabel: "Filmmaker + Direção",
+    ano: "2025 - 2026",
     videoId: "",
     descricao: "Produção de conteúdo audiovisual para a marca Carolina Herrera em plataformas digitais.",
     ficha: {
-      "Função": "Filmmaker",
+      "Função": "Filmmaker + Direção",
       "Marca": "Carolina Herrera",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
       "Tipo": "Conteúdo para Redes Sociais",
-      "Ano": "2025"
+      "Ano": "2025 - 2026"
     },
     videos: [
       { youtubeId: "S0j8u7mk5m0", talento: "Khiara" },
       { youtubeId: "qLu3vudI7As", talento: "Drico Alves" },
-      { youtubeId: "7ASm4zJXidk", talento: "Diogo Malta" },
-      { youtubeId: "cF1syOFPE7M", talento: "Diogo Malta" },
+      { youtubeId: "7ASm4zJXidk", direcao: true, talento: "Diogo Malta" },
+      { youtubeId: "cF1syOFPE7M", direcao: true, talento: "Diogo Malta" },
       { youtubeId: "Xwdx-OOk_0U", talento: "Day Mesquita" }
     ],
     galeria: []
@@ -1153,7 +1226,10 @@ const projetos = [
       { youtubeId: "TMiHks55BgA", direcao: true, talento: "Luiza Veloso" },
       { youtubeId: "OdCiyIQH-rE", direcao: true, talento: "Luiza Veloso" },
       { youtubeId: "rtLXU60r4Qc", talento: "Rodrigo Rabello" },
-      { youtubeId: "8PUTeD8Aj5U", talento: "Rodrigo Rabello" }
+      { youtubeId: "8PUTeD8Aj5U", talento: "Rodrigo Rabello" },
+      { arquivo: "86a6b0nxc", talento: "Rod Gomes" },
+      { arquivo: "86a6b12p5", talento: "Larissa Venturini" },
+      { arquivo: "86a6b12qb", talento: "Larissa Venturini" }
     ],
     galeria: []
   },
@@ -1243,17 +1319,17 @@ const projetos = [
     id: 32,
     nome: "Movida",
     categoria: "video",
-    categoriaLabel: "Filmmaker",
-    ano: "2025",
+    categoriaLabel: "Filmmaker + Direção",
+    ano: "2025 - 2026",
     videoId: "",
     descricao: "Produção de conteúdo audiovisual para campanhas da Movida em plataformas digitais.",
     ficha: {
-      "Função": "Filmmaker",
+      "Função": "Filmmaker + Direção",
       "Marca": "Movida",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
       "Tipo": "Conteúdo para Redes Sociais",
-      "Ano": "2025"
+      "Ano": "2025 - 2026"
     },
     videos: [
       { youtubeId: "3yGiT5qdrys", talento: "Marcelo Klein" },
@@ -1263,7 +1339,9 @@ const projetos = [
       { youtubeId: "cdVMwx2pjwQ", talento: "Clara Giffoni" },
       { youtubeId: "fjBwFzbjzgw", talento: "Marcelo Klein" },
       { youtubeId: "1vJz6i2Oysw", talento: "Clara Giffoni" },
-      { youtubeId: "8zVNOrVPzZs", talento: "Clara Giffoni" }
+      { youtubeId: "8zVNOrVPzZs", talento: "Clara Giffoni" },
+      { arquivo: "17tw8yvgvcr", direcao: true, talento: "Renan Teiva" },
+      { arquivo: "17tw8yvgvct", direcao: true, talento: "Renan Teiva" }
     ],
     galeria: []
   },
@@ -1287,7 +1365,8 @@ const projetos = [
       { youtubeId: "49QCUcSAKuA", talento: "Lara Gay" },
       { youtubeId: "Y6SqHlpv3RM", talento: "Lara Gay" },
       { youtubeId: "MURgCVfDNbg", talento: "Lara Gay" },
-      { youtubeId: "l_NFuiXX8Hs", talento: "Lara Gay" }
+      { youtubeId: "l_NFuiXX8Hs", talento: "Lara Gay" },
+      { arquivo: "86aarcky1", talento: "Yago Capita" }
     ],
     galeria: []
   },
@@ -1317,7 +1396,9 @@ const projetos = [
       { youtubeId: "PVuKOKW0TMw", talento: "Júlia Horta" },
       { youtubeId: "bL1QKnbPACg", talento: "Júlia Horta" },
       { youtubeId: "2JwwXfYXo4k", talento: "Hannah Beatriz" },
-      { youtubeId: "p6FXXTSpL0E", talento: "Hannah Beatriz" }
+      { youtubeId: "p6FXXTSpL0E", talento: "Hannah Beatriz" },
+      { arquivo: "86a9amqrx", talento: "Hannah Beatriz" },
+      { arquivo: "86a9amquv", talento: "Hannah Beatriz" }
     ],
     galeria: []
   },
@@ -1342,7 +1423,8 @@ const projetos = [
       { youtubeId: "RzaWv1-lxQ0", talento: "Vinicius Scribel" },
       { youtubeId: "Hl5U6xSQ-o0", talento: "Vinicius Scribel" },
       { youtubeId: "TNwbZRTjOZI", talento: "Vinicius Scribel" },
-      { youtubeId: "OTFYJYOT2Uo", talento: "Vinicius Scribel" }
+      { youtubeId: "OTFYJYOT2Uo", talento: "Vinicius Scribel" },
+      { arquivo: "86a98afnm", talento: "Nalu Moura" }
     ],
     galeria: []
   },
@@ -1419,7 +1501,10 @@ const projetos = [
       { youtubeId: "rvWxO415PTw", talento: "Cachorro - Yago" },
       { youtubeId: "P0qRbPVlkcY", talento: "Loretta Martins" },
       { youtubeId: "y_DVjSTJGkA", talento: "Loretta Martins" },
-      { youtubeId: "C8LcFan2gAs", talento: "Jorge Hissa" }
+      { youtubeId: "C8LcFan2gAs", talento: "Jorge Hissa" },
+      { arquivo: "86abac7x2", talento: "Jorge Hissa" },
+      { arquivo: "86abaccbn", talento: "Pinga" },
+      { arquivo: "86abaccmr", talento: "Jorge Hissa" }
     ],
     galeria: []
   },
@@ -1428,7 +1513,7 @@ const projetos = [
     nome: "Carrefour",
     categoria: "video",
     categoriaLabel: "Filmmaker + Direção",
-    ano: "2025",
+    ano: "2026",
     videoId: "",
     descricao: "Produção de conteúdo audiovisual para campanhas do Carrefour em plataformas digitais.",
     ficha: {
@@ -1654,7 +1739,9 @@ const projetos = [
       { youtubeId: "fwhdF2NlIpY", direcao: true, talento: "Camille Ana Claudia Padilha Savylla" },
       { youtubeId: "1kdog5TY15k", direcao: true, talento: "Camille Ana Claudia Padilha Savylla" },
       { youtubeId: "JKvGdRN-eeE", direcao: true, talento: "Equipe Allfluence" },
-      { instagramUrl: "https://www.instagram.com/p/DVyIN0uERJL/", talento: "Oscar 2026 - Produção com IA" }
+      { instagramUrl: "https://www.instagram.com/p/DVyIN0uERJL/", talento: "Oscar 2026 - Produção com IA" },
+      { arquivo: "86ae0t4uk", direcao: true, talento: "Equipe Allfluence" },
+      { arquivo: "86a6t2a88", talento: "Equipe Allfluence" }
     ],
     galeria: []
   },
@@ -1675,7 +1762,8 @@ const projetos = [
       "Ano": "2025"
     },
     videos: [
-      { youtubeId: "mV13Vf1yRzg", talento: "Raphael Monteiro" }
+      { youtubeId: "mV13Vf1yRzg", talento: "Raphael Monteiro" },
+      { arquivo: "86a6j4cfb", talento: "Raphael Monteiro" }
     ],
     galeria: []
   },
@@ -1733,7 +1821,8 @@ const projetos = [
       { youtubeId: "RENf_JTMZ5A", talento: "Quéren Hapuque" },
       { youtubeId: "IptEabWDjW0", talento: "Quéren Hapuque" },
       { youtubeId: "BUz4VewUxJ0", talento: "Quéren Hapuque" },
-      { youtubeId: "wsDZVmBUrNo", talento: "Letícia Pedro" }
+      { youtubeId: "wsDZVmBUrNo", talento: "Letícia Pedro" },
+      { arquivo: "86ac6vvcq", talento: "Wesley Oliboni" }
     ],
     galeria: []
   },
@@ -1781,7 +1870,10 @@ const projetos = [
       { youtubeId: "OFMijRGWQcw", direcao: true, talento: "Larissa Venturini" },
       { youtubeId: "G_ggKHUkqJ8", direcao: true, talento: "Larissa Venturini" },
       { youtubeId: "TFU6R7oTlUQ", direcao: true, talento: "Larissa Venturini" },
-      { youtubeId: "pJfBXKSByCc", direcao: true, talento: "Larissa Venturini" }
+      { youtubeId: "pJfBXKSByCc", direcao: true, talento: "Larissa Venturini" },
+      { arquivo: "86a88erpq", talento: "Clara Giffoni" },
+      { arquivo: "86a88erq4", talento: "Clara Giffoni" },
+      { arquivo: "86a88erqk", talento: "Clara Giffoni" }
     ],
     galeria: []
   },
@@ -1998,27 +2090,27 @@ const projetos = [
     id: 55,
     nome: "Mycon",
     categoria: "video",
-    categoriaLabel: "Filmmaker",
-    ano: "2025",
+    categoriaLabel: "Filmmaker + Direção",
+    ano: "2026",
     videoId: "",
     descricao: "Produção de conteúdo audiovisual para campanhas da Mycon em plataformas digitais.",
     ficha: {
-      "Função": "Filmmaker",
+      "Função": "Filmmaker + Direção",
       "Marca": "Mycon",
       "Plataforma": "TikTok",
       "Agência": "Allfluence",
       "Tipo": "Conteúdo para Redes Sociais",
-      "Ano": "2025"
+      "Ano": "2026"
     },
     videos: [
-      { youtubeId: "KArk5ZJES3A", talento: "Adam Pereira" },
-      { youtubeId: "dYoqcyU082E", talento: "Malu Medina" },
-      { youtubeId: "49Wu2PZjiTY", talento: "Adam Pereira" },
-      { youtubeId: "x7xXZs3LeEw", talento: "Malu Medina" },
-      { youtubeId: "gQvE6zuFLR4", talento: "Adam Pereira" },
-      { youtubeId: "MGnkhl2Dx84", talento: "Malu Medina" },
-      { youtubeId: "4swS2g9mh80", talento: "Malu Medina" },
-      { youtubeId: "tdXXqQLKeCA", talento: "Adam Pereira" }
+      { youtubeId: "KArk5ZJES3A", direcao: true, talento: "Adam Pereira" },
+      { youtubeId: "dYoqcyU082E", direcao: true, talento: "Malu Medina" },
+      { youtubeId: "49Wu2PZjiTY", direcao: true, talento: "Adam Pereira" },
+      { youtubeId: "x7xXZs3LeEw", direcao: true, talento: "Malu Medina" },
+      { youtubeId: "gQvE6zuFLR4", direcao: true, talento: "Adam Pereira" },
+      { youtubeId: "MGnkhl2Dx84", direcao: true, talento: "Malu Medina" },
+      { youtubeId: "4swS2g9mh80", direcao: true, talento: "Malu Medina" },
+      { youtubeId: "tdXXqQLKeCA", direcao: true, talento: "Adam Pereira" }
     ],
     galeria: []
   },
@@ -2027,7 +2119,7 @@ const projetos = [
     nome: "Atacadão",
     categoria: "video",
     categoriaLabel: "Filmmaker + Direção",
-    ano: "2025",
+    ano: "2026",
     videoId: "",
     descricao: "Produção de conteúdo audiovisual para campanhas da Atacadão em plataformas digitais.",
     ficha: {
@@ -2064,6 +2156,311 @@ const projetos = [
     videos: [
       { youtubeId: "thP2xd7T1ok", talento: "João Victor" },
       { youtubeId: "XNKlYL9lKBA", talento: "João Victor" }
+    ],
+    galeria: []
+  },
+  {
+    id: 73,
+    nome: "7Games",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da 7Games em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "7Games",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a6weje0", talento: "Loretta Martins" },
+      { arquivo: "86a6wejb0", talento: "Loretta Martins" }
+    ],
+    galeria: []
+  },
+  {
+    id: 74,
+    nome: "Adobe",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da Adobe em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Adobe",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a8yb488", talento: "Clara Giffoni" },
+      { arquivo: "86a8yb49w", talento: "Clara Giffoni" },
+      { arquivo: "86a8yb4b9", talento: "Clara Giffoni" }
+    ],
+    galeria: []
+  },
+  {
+    id: 75,
+    nome: "Alfa Bet",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da Alfa Bet em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Alfa Bet",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a7b6a8j", talento: "Raphael Monteiro" },
+      { arquivo: "86a7b6a9b", talento: "Raphael Monteiro" },
+      { arquivo: "86a7b6aa3", talento: "Raphael Monteiro" },
+      { arquivo: "86a7b6abg", talento: "Raphael Monteiro" }
+    ],
+    galeria: []
+  },
+  {
+    id: 76,
+    nome: "Banco BMG",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas do Banco BMG em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Banco BMG",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a788rvp", talento: "Pablo Sant'Anna" },
+      { arquivo: "86a788rnm", talento: "Pablo Sant'Anna" },
+      { arquivo: "86a788rjb", talento: "Pablo Sant'Anna" },
+      { arquivo: "86a788re5", talento: "Pablo Sant'Anna" }
+    ],
+    galeria: []
+  },
+  {
+    id: 77,
+    nome: "Betão",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas do Betão em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Betão",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a6wejqd", talento: "Adam Pereira" },
+      { arquivo: "86a6wejjm", talento: "Adam Pereira" },
+      { arquivo: "86a6wejf4", talento: "Adam Pereira" }
+    ],
+    galeria: []
+  },
+  {
+    id: 78,
+    nome: "Câmara do Rio",
+    categoria: "video",
+    categoriaLabel: "Filmmaker + Direção",
+    ano: "2026",
+    videoId: "",
+    descricao: 'Direção e filmagem da campanha "Se faz bem pro Rio, a Câmara aprova", da Câmara Municipal do Rio de Janeiro.',
+    ficha: {
+      "Função": "Filmmaker + Direção",
+      "Marca": "Câmara Municipal do Rio de Janeiro",
+      "Plataforma": "Redes Sociais",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2026"
+    },
+    videos: [
+      { arquivo: "86abqw7tj", horizontal: true, direcao: true },
+      { arquivo: "86abqw7ty", horizontal: true, direcao: true },
+      { arquivo: "86abqw7up", horizontal: true, direcao: true },
+      { arquivo: "86abqw7v6", horizontal: true, direcao: true }
+    ],
+    galeria: []
+  },
+  {
+    id: 79,
+    nome: "Disney",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da Disney em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Disney",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a6ak7yz", talento: "Apollo" }
+    ],
+    galeria: []
+  },
+  {
+    id: 80,
+    nome: "Mantecorp Skincare",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da Mantecorp Skincare, marca da Hypera Pharma, em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Mantecorp Skincare (Hypera Pharma)",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a8pf26p-choco", talento: "Nalu Moura" },
+      { arquivo: "86a8pf26p-selection", talento: "Nalu Moura" },
+      { arquivo: "86a8pf26p-berry", talento: "Nalu Moura" },
+      { arquivo: "86a8pf27t", talento: "Letícia Pedro" },
+      { arquivo: "86a8pf28n", talento: "Letícia Pedro" },
+      { arquivo: "86a8pf29g", talento: "Nalu Moura" }
+    ],
+    galeria: []
+  },
+  {
+    id: 81,
+    nome: "Ibmec",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas do Ibmec em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Ibmec",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a7wgtxn", talento: "Julia Nogueira" },
+      { arquivo: "86a7wgty4", talento: "Julia Nogueira" },
+      { arquivo: "86a7wgtyf", talento: "Julia Nogueira" },
+      { arquivo: "86a7wgtyu", talento: "Julia Nogueira" }
+    ],
+    galeria: []
+  },
+  {
+    id: 82,
+    nome: "Idomed",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas do Idomed em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Idomed",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a7vac9c", talento: "Lívia Lima" },
+      { arquivo: "86a7vac9f", talento: "Lívia Lima" },
+      { arquivo: "86a7vac9g", talento: "Lívia Lima" },
+      { arquivo: "86a7vac9j", talento: "Lívia Lima" }
+    ],
+    galeria: []
+  },
+  {
+    id: 83,
+    nome: "Koin",
+    categoria: "video",
+    categoriaLabel: "Filmmaker + Direção",
+    ano: "2026",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da Koin em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker + Direção",
+      "Marca": "Koin",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2026"
+    },
+    videos: [
+      { arquivo: "17tw8yvjnfw", direcao: true, talento: "Vinícius Januário" },
+      { arquivo: "17tw8yvjnfz", direcao: true, talento: "Vinícius Januário" }
+    ],
+    galeria: []
+  },
+  {
+    id: 84,
+    nome: "Strepsils",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas de Strepsils em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Strepsils",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a7vac9p", talento: "Vitória Rodrigues" },
+      { arquivo: "86a7vaca1", talento: "Vitória Rodrigues" },
+      { arquivo: "86a7vacaa", talento: "Vitória Rodrigues" },
+      { arquivo: "86a7vacad", talento: "Vitória Rodrigues" }
+    ],
+    galeria: []
+  },
+  {
+    id: 85,
+    nome: "Wyden",
+    categoria: "video",
+    categoriaLabel: "Filmmaker",
+    ano: "2025",
+    videoId: "",
+    descricao: "Produção de conteúdo audiovisual para campanhas da Wyden em plataformas digitais.",
+    ficha: {
+      "Função": "Filmmaker",
+      "Marca": "Wyden",
+      "Plataforma": "TikTok",
+      "Agência": "Allfluence",
+      "Tipo": "Conteúdo para Redes Sociais",
+      "Ano": "2025"
+    },
+    videos: [
+      { arquivo: "86a98af5j", talento: "Frederico Volkmann" },
+      { arquivo: "86a98af76", talento: "Frederico Volkmann" },
+      { arquivo: "86a98afd4", talento: "Frederico Volkmann" },
+      { arquivo: "86a98affx", talento: "Frederico Volkmann" }
     ],
     galeria: []
   }
@@ -2881,6 +3278,33 @@ function montarVideoYouTube(container, id, { autoplay = false } = {}) {
   return true;
 }
 
+// Vídeo que só existe nos Releases, sem cópia no YouTube: `arquivo` é o nome do
+// mp4 (o id do card no ClickUp). Aqui não há embed para onde voltar, então a
+// falha vira um aviso em vez de um player preto.
+function urlVideoArquivo(arquivo) {
+  return `${BASE_VIDEOS_1080}${encodeURIComponent(arquivo)}.mp4`;
+}
+
+function montarVideoArquivo(container, { arquivo, horizontal }, { autoplay = false } = {}) {
+  container.innerHTML = `<video controls playsinline ${autoplay ? 'autoplay ' : ''}preload="metadata" style="width:100%;height:100%;object-fit:contain;background:#000"><source src="${urlVideoArquivo(arquivo)}#t=0.1" type="video/mp4">Seu navegador não suporta vídeo.</video>`;
+  // Quase todos são 9:16; os 16:9 trazem `horizontal: true`. Não dá para deixar
+  // só com ajustarProporcaoLocal: no celular expandirPlayer decide a orientação
+  // da tela no mesmo clique, antes de os metadados chegarem.
+  marcarProporcao(container, !horizontal);
+  ajustarProporcaoLocal(container);
+
+  const video = container.querySelector('video');
+  video.querySelector('source').addEventListener('error', () => {
+    if (!container.contains(video)) return;
+    sairTelaCheia();
+    const aviso = document.createElement('p');
+    aviso.className = 'modal__video-erro';
+    aviso.setAttribute('role', 'status');
+    aviso.textContent = 'Este vídeo não carregou. Verifique a conexão e tente de novo em instantes.';
+    video.replaceWith(aviso);
+  }, { once: true });
+}
+
 function marcarProporcao(container, ehVertical) {
   container.classList.toggle('modal__video--vertical', !!ehVertical);
   // Trocar de vídeo dentro do mesmo modal precisa limpar a moldura do Instagram,
@@ -2941,7 +3365,7 @@ function ajustarProporcaoLocal(container) {
 // Melhor omiti-lo até ser re-hospedado.
 function videoReproduzivel(v) {
   if (!v) return false;
-  if (v.youtubeId) return true;
+  if (v.youtubeId || v.arquivo) return true;
   if (v.instagramUrl) return !!urlEmbedInstagram(v.instagramUrl);
   if (!v.url) return false;
   return !/^https?:\/\//i.test(v.url) || v.url.startsWith(location.origin);
@@ -3214,6 +3638,8 @@ function openModal(id) {
     videoEl.style.display = '';
     if (displayVideos[0].youtubeId) {
       montarVideoYouTube(videoEl, displayVideos[0].youtubeId);
+    } else if (displayVideos[0].arquivo) {
+      montarVideoArquivo(videoEl, displayVideos[0]);
     } else if (displayVideos[0].instagramUrl) {
       videoEl.innerHTML = htmlEmbedInstagram(displayVideos[0].instagramUrl);
       marcarProporcaoInstagram(videoEl, POSTS_IG_ALTOS.has(codigoInstagram(displayVideos[0].instagramUrl)));
@@ -3330,13 +3756,15 @@ function openModal(id) {
         <div class="modal__video-card-play">
           <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
         </div>
-        <span class="modal__video-card-talent">${escapeHTML(v.talento || 'Video ' + (i + 1))}</span>
+        <span class="modal__video-card-talent">${escapeHTML(v.talento || 'Vídeo ' + (i + 1))}</span>
       `;
       card.addEventListener('click', () => {
         if (v.youtubeId) {
           // O clique no card é o gesto do usuário: o arquivo 1080p já pode
           // começar sozinho, com som.
           montarVideoYouTube(videoEl, v.youtubeId, { autoplay: true });
+        } else if (v.arquivo) {
+          montarVideoArquivo(videoEl, v, { autoplay: true });
         } else if (v.instagramUrl) {
           videoEl.innerHTML = htmlEmbedInstagram(v.instagramUrl);
           marcarProporcaoInstagram(videoEl, POSTS_IG_ALTOS.has(codigoInstagram(v.instagramUrl)));
@@ -3582,7 +4010,10 @@ items.forEach(item => {
   if (!hasVideos || !videosOk.length) return;
 
   const firstVideo = videosOk[0];
-  if (!firstVideo.url && !firstVideo.youtubeId) return;
+  if (!firstVideo.url && !firstVideo.youtubeId && !firstVideo.arquivo) return;
+  // Toque também dispara mouseenter: sem isto o celular baixaria a prévia em
+  // 1080p ao mesmo tempo que o player do modal.
+  if (firstVideo.arquivo && !window.matchMedia('(hover: hover)').matches) return;
 
   let hoverVideo = null;
   let hoverTimeout = null;
@@ -3603,7 +4034,7 @@ items.forEach(item => {
         hoverVideo.tabIndex = -1;
       } else {
         hoverVideo = document.createElement('video');
-        hoverVideo.src = firstVideo.url;
+        hoverVideo.src = firstVideo.arquivo ? urlVideoArquivo(firstVideo.arquivo) : firstVideo.url;
         hoverVideo.muted = true;
         hoverVideo.loop = true;
         hoverVideo.playsInline = true;
