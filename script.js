@@ -3533,10 +3533,22 @@ function sairTelaCheia() {
   }
 }
 
+let telaCheiaAnterior = null;
 document.addEventListener('fullscreenchange', () => {
-  if (!document.fullscreenElement) {
+  const atual = document.fullscreenElement;
+  const anterior = telaCheiaAnterior;
+  telaCheiaAnterior = atual;
+  if (!atual) {
     liberarOrientacao();
     esconderDicaGirar();
+    return;
+  }
+  // Quem está em tela cheia é o container, e o botão nativo do <video> não sabe
+  // disso: em vez de sair, ele põe o vídeo em tela cheia por cima, e o toque
+  // seguinte só volta para o container. Sem isto o botão nunca devolve ao modal.
+  // São duas saídas porque cada exitFullscreen desfaz um nível só.
+  if (atual.tagName === 'VIDEO' && anterior && anterior !== atual && anterior.contains(atual)) {
+    document.exitFullscreen().then(() => document.exitFullscreen()).catch(() => {});
   }
 });
 
@@ -4148,6 +4160,31 @@ if (modalVideoEl) {
     // dele não havia player para receber o comando.
     prepararPlayerYT(modalVideoEl);
   });
+
+  // No toque, os controles nativos do <video> ficam com o gesto: o click não sai
+  // deles e o listener acima nunca roda. O que chega é o `play`, com o gesto
+  // ainda valendo. Captura porque evento de mídia não borbulha.
+  let arrastandoBarra = false;
+  modalVideoEl.addEventListener('pause', e => {
+    // Arrastar a barra com o vídeo tocando pausa e dá play sozinho ao soltar.
+    // Nesse pause a busca já começou; no do botão, não.
+    arrastandoBarra = e.target.seeking;
+  }, true);
+  modalVideoEl.addEventListener('play', e => {
+    const video = e.target;
+    const retomada = arrastandoBarra;
+    arrastandoBarra = false;
+    // Vídeo trocado pelos cards: a tela cheia já foi pedida no clique, e este play
+    // pode chegar depois de a pessoa ter saído dela.
+    if (video.autoplay) {
+      video.autoplay = false;
+      return;
+    }
+    if (retomada || video.webkitDisplayingFullscreen) return;
+    // Play sem toque (fone, tecla de mídia): o navegador negaria a tela cheia.
+    if (navigator.userActivation && !navigator.userActivation.isActive) return;
+    expandirPlayer(modalVideoEl);
+  }, true);
 }
 
 document.addEventListener('keydown', e => {
