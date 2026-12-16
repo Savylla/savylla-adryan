@@ -2300,27 +2300,6 @@ const projetos = [
     galeria: []
   },
   {
-    id: 79,
-    nome: "Disney+",
-    categoria: "video",
-    categoriaLabel: "Filmmaker",
-    ano: "2025",
-    videoId: "",
-    descricao: "Produção de conteúdo audiovisual para campanhas do Disney+ em plataformas digitais.",
-    ficha: {
-      "Função": "Filmmaker",
-      "Marca": "Disney+",
-      "Plataforma": "TikTok",
-      "Agência": "Allfluence",
-      "Tipo": "Conteúdo para Redes Sociais",
-      "Ano": "2025"
-    },
-    videos: [
-      { arquivo: "86a6ak7yz", talento: "Apollo" }
-    ],
-    galeria: []
-  },
-  {
     id: 80,
     nome: "Mantecorp Skincare",
     categoria: "video",

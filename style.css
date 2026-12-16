@@ -1111,20 +1111,17 @@ body.nav-open .header nav { opacity: 0; pointer-events: none; }
 /* Mesmo caso para as compactas (selo redondo e logos empilhadas): no teto de
    55px o texto interno delas fica ilegível. */
 .marcas__item[data-name="Câmara do Rio"] .marcas__logo { max-height: 92px; }
-.marcas__item[data-name="Disney+"] .marcas__logo,
 .marcas__item[data-name="Mantecorp Skincare"] .marcas__logo { max-height: 72px; }
 
 @media (max-width: 768px) {
   .marcas__item[data-name="Nescau"] .marcas__logo { max-height: 62px; max-width: 74px; }
   .marcas__item[data-name="Câmara do Rio"] .marcas__logo { max-height: 76px; }
-  .marcas__item[data-name="Disney+"] .marcas__logo,
   .marcas__item[data-name="Mantecorp Skincare"] .marcas__logo { max-height: 56px; }
 }
 
 @media (max-width: 480px) {
   .marcas__item[data-name="Nescau"] .marcas__logo { max-height: 54px; max-width: 64px; }
   .marcas__item[data-name="Câmara do Rio"] .marcas__logo { max-height: 68px; }
-  .marcas__item[data-name="Disney+"] .marcas__logo,
   .marcas__item[data-name="Mantecorp Skincare"] .marcas__logo { max-height: 48px; }
 }
 
